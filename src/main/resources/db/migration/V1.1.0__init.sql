@@ -1,0 +1,1 @@
+INSERT INTO `sys`.`user`(`id`, `user_name`, `account`, `password`, `create_by`, `create_time`, `update_by`, `update_time`, `remove_flag`, `status`, `password_expired`) VALUES (1, '测试', '测试', '135466', 1, '2025-08-14 17:13:09', 1, '2025-08-14 17:13:13', 0, 1, 1);
